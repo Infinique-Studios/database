@@ -1,0 +1,11 @@
+{
+  "id": "winter-walk",
+  "name": "Take a winter walk",
+  "description": "Go for a short walk and notice something beautiful.",
+  "difficulty": "easy",
+  "heroImage": "../media/quests/winter-walk.jpg",
+  "requiresCompletionPhoto": true,
+  "season": "winter",
+  "availableFrom": "2026-12-01",
+  "availableUntil": "2027-02-28"
+}
