@@ -1,0 +1,16 @@
+{
+  "id": "mystery-christmas-letter-2026",
+  "name": "The Mystery Christmas Letter",
+  "description": "Write a mysterious little Christmas letter for someone and leave them wondering who sent it.",
+  "difficulty": "easy",
+  "heroImage": "",
+  "requiresCompletionPhoto": true,
+  "type": "seasonal",
+  "season": "Winter",
+  "instructions": "Write a heartfelt or funny Christmas letter anonymously and give it to someone you know.",
+  "fieldNotes": [
+    "Handwriting makes it feel extra personal.",
+    "You can include a tiny Christmas doodle.",
+    "Don't reveal your identity unless they figure it out!"
+  ]
+}
