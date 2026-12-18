@@ -1,0 +1,15 @@
+{
+  "id": "friend-proposal-skit",
+  "name": "The planned Proposal",
+  "description": "Go for a walk with a friend. Ask someone politely to film a short skit, then stage an over-the-top proposal to your other friend. They dramatically reject you and walk away.",
+  "difficulty": "Hard",
+  "heroImage": "",
+  "requiresCompletionPhoto": true,
+  "type": "regular",
+  "instructions": "Make sure both friends agree to take part, and DO NOT tell the person filming that it is a skit. Keep the performance brief and leave everyone jaw dropping.",
+  "fieldNotes": [
+    "DO NOT tell the stranger about the skit, until it's over.",
+    "Make sure to get a realistic ring.",
+    "Bigger the crowd, the crazier you are."
+  ]
+}
