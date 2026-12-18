@@ -1,0 +1,16 @@
+{
+  "id": "gingerbread-architect-2026",
+  "name": "The Gingerbread Architect",
+  "description": "Build your very own gingerbread masterpiece. It can be beautiful, ridiculous, or questionable...",
+  "difficulty": "medium",
+  "heroImage": "",
+  "requiresCompletionPhoto": true,
+  "type": "seasonal",
+  "season": "Winter",
+  "instructions": "Create a gingerbread house or a Christmas-themed edible structure using whatever ingredients you have.",
+  "fieldNotes": [
+    "Creativity matters more than perfection.",
+    "Don't worry if the roof collapses.",
+    "Give your creation a ridiculous name."
+  ]
+}
