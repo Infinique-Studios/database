@@ -1,0 +1,15 @@
+{
+  "id": "choo-choo-train",
+  "name": "The Choo Choo",
+  "description": "Become one long as possible human train by assembling a line of people moving in perfect sync.",
+  "difficulty": "medium",
+  "heroImage": "",
+  "requiresCompletionPhoto": true,
+  "type": "regular",
+  "season": "Regular",
+  "instructions": "Gather at least five willing participants, stand in a line, and attempt to walk together like one long train.",
+  "fieldNotes": [
+    "Everyone must synchronize their steps.",
+    "Give your the train a name."
+  ]
+}
