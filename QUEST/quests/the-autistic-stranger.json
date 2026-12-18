@@ -1,0 +1,17 @@
+{
+  "id": "the-autistic-stranger",
+  "name": "The 'Austistic' Stranger",
+  "description": "Convince a random stranger to approach another stranger telling them it's your 'autistic cousin' and to compliment something about them without revealing that you've orchestrated the entire interaction.",
+  "difficulty": "medium",
+  "heroImage": "",
+  "requiresCompletionPhoto": true,
+  "type": "regular",
+  "season": "Regular",
+  "instructions": "Find a stranger to approach another stranger. Tell them your austic cousin has something particularly cool about them, like their hat, outfit, or accessories, and ask whether they'd be willing to compliment them. You tell them to find you at X in Y seconds. Then instantly find another stranger and say that your autistic friend thinks that particular thing about them is cool watch the interaction unfold.",
+  "fieldNotes": [
+    "Pick something genuinely compliment-worthy.",
+    "Don't reveal the setup until after the interaction.",
+    "The stranger must be comfortable participating.",
+    "Get a photo together with everyone's permission."
+  ]
+}
