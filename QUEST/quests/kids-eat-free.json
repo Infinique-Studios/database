@@ -1,0 +1,17 @@
+{
+  "id": "kids-eat-free",
+  "name": "The 'Kids' eat free!",
+  "description": "Kidnap one of your friends (with consent), dress them up as a baby, put them in a stroller, and investigate whether restaurants have special treatment for their totally legit little customer.",
+  "difficulty": "hard",
+  "heroImage": "",
+  "requiresCompletionPhoto": true,
+  "type": "regular",
+  "season": "Regular",
+  "instructions": "One of your friends has decided adulthood is overrated. Dress them up in a baby outfit and take them on a stroller adventure. Visit a restaurant where they offer complimentary treats or discounts for babies. Ask them whether the kids eat free, try not to get caught.",
+  "fieldNotes": [
+    "Your baby must be a consenting adult.",
+    "Bring a stroller that can safely accommodate the participant.",
+    "Don't block entrances or disturb other customers.",
+    "Document the restaurant's reaction!"
+  ]
+}
