@@ -1,0 +1,15 @@
+{
+  "id": "council-of-dummies",
+  "name": "The Council of Dummies",
+  "description": "Gather at least five people and hold an extremely serious meeting about the most unimportant topic imaginable.",
+  "difficulty": "easy",
+  "heroImage": "",
+  "requiresCompletionPhoto": true,
+  "type": "regular",
+  "season": "Regular",
+  "instructions": "Recruit willing participants, sit in a circle, and conduct a formal meeting about a completely ridiculous topic. Make sure to do this in a public space like the park where more people can join in.",
+  "fieldNotes": [
+    "One person must act as the chairman.",
+    "Take a picture of the council."
+  ]
+}
