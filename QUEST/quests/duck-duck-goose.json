@@ -1,0 +1,18 @@
+{
+  "id": "duck-duck-goose",
+  "name": "Duck, Duck, GOOSE!",
+  "description": "Assemble a herd of participants and play a round of Duck, Duck, Goose together.",
+  "difficulty": "medium",
+  "heroImage": "",
+  "requiresCompletionPhoto": true,
+  "type": "regular",
+  "season": "Regular",
+  "instructions": "Find a suitable public space, invite a group of friendly strangers to participate, and organize a game of Duck, Duck, Goose. Make sure to introduct everyone's name before starting!",
+  "fieldNotes": [
+    "Aim for at least 5 participants (including yourself).",
+    "The more unexpected the group, the better!",
+    "Explain the rules if someone doesn't know how to play.",
+    "Make sure there's enough room to run around safely.",
+    "Capture a group photo of your newly assembled chaos crew!"
+  ]
+}
