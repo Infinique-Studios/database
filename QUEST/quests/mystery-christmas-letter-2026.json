@@ -7,6 +7,8 @@
   "requiresCompletionPhoto": true,
   "type": "seasonal",
   "season": "Winter",
+  "availableFrom": "2026-12-01",
+  "availableUntil": "2026-12-31",
   "instructions": "Write a heartfelt or funny Christmas letter anonymously and give it to someone you know.",
   "fieldNotes": [
     "Handwriting makes it feel extra personal.",
