@@ -1,0 +1,21 @@
+{
+  "id": "beach-battle-royale",
+  "name": "BEACH BATTLE ROYALE!",
+  "description": "Assemble two-person teams and challenge other beachgoers to WRESLE! One teammate carries or supports the other while teams try to knock each other down. Last team standing wins!",
+  "difficulty": "hard",
+  "heroImage": "",
+  "requiresCompletionPhoto": true,
+  "type": "regular",
+  "season": "Regular",
+  "instructions": "Head to a suitable beach and recruit willing participants. Form teams of two, with one person supporting their teammate on their neck/head. Compete in a wresle challenge in the water. The last team maintaining their balance wins! Pool noodles are an optional prop.",
+  "fieldNotes": [
+    "You need at least 4 participants to get started.",
+    "Everyone must explicitly agree to participate.",
+    "Keep the game in waist height level water.",
+    "Make sure the waves makes it harder",
+    "No tackling, dunking, neck or head carrying.",
+    "Pool noodles are optional.",
+    "Stop immediately if anyone feels uncomfortable or if someone needs help.",
+    "Get a photo of the winning team!"
+  ]
+}
